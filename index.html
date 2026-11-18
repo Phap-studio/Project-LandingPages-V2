@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WProfile'P</title>
+  <meta name="description" content="Product designer based in Ho Chi Minh City, Vietnam. Specializing in web and mobile product design, design systems, and minimalist interfaces.">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+
+  <!-- Typography: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Subtle diagonal pinstripe area on top (as seen in reference) -->
+  <div class="top-pattern-area" aria-hidden="true"></div>
+
+  <!-- Centered Single-Column Layout -->
+  <div class="layout-wrapper">
+    
+    <!-- Top Bar: Monogram Logo & Nav / Switch -->
+    <header class="header-bar">
+      <div class="brand-monogram">Vuong Phap</div>
+      <div class="header-actions">
+        <a href="#about" class="nav-anchor-link">About</a>
+        <a href="#projects" class="nav-anchor-link">Projects</a>
+        <a href="#contact" class="nav-anchor-link">Contact</a>
+        <button id="theme-toggle" class="theme-switch-btn" aria-label="Toggle dark/light mode" title="Toggle Theme">
+          <!-- Sun Icon (for Dark Theme) -->
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (for Light Theme) -->
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- PROMINENT HERO PROFILE CARD (Direct reproduction of the reference image) -->
+    <section class="profile-card" aria-label="Profile Card">
+      <div class="card-header">
+        <img class="avatar-initials" src="123.jpg" alt="Ảnh đại diện của Trần Vương Pháp" draggable="false" oncontextmenu="return false">
+        <div class="card-title-wrap">
+          <h1 class="card-name">Tran Vuong Phap</h1>
+          <p class="card-subtitle">Designer Website, Ho Chi Minh City</p>
+        </div>
+      </div>
+
+      <div class="card-rows">
+        <div class="card-row">
+          <span class="row-label">Focus</span>
+          <span class="row-value">Web &amp; mobile product design</span>
+        </div>
+
+        <div class="card-row">
+          <span class="row-label">Availability</span>
+          <span class="row-value">
+            <span class="availability-pill">
+              <span class="status-dot"></span>
+              Open to work
+            </span>
+          </span>
+        </div>
+        <div class="card-row">
+          <span class="row-label">Based in</span>
+          <span class="row-value">Ho Chi Minh City, Vietnam</span>
+        </div>
+      </div>
+
+      <div class="card-cta-row">
+        <a href="#contact" class="btn-card-action">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- 01 ABOUT SECTION (Direct reproduction of the reference layout) -->
+    <section id="about" class="doc-section">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 class="section-heading">About</h2>
+      </div>
+
+      <div class="about-content-layout">
+        <!-- Left: narrative paragraphs -->
+        <div class="about-text">
+          <p>
+           I enjoy creating digital products and turning ideas into simple, user-friendly designs. I work on web and mobile interfaces, focusing on clean layouts and practical solutions.<br>
+           I also enjoy exploring new ideas, improving my skills, and working on personal and freelance projects.
+          </p>
+          <p>
+           I'm interested in digital products and web design. I enjoy turning ideas into clean, simple, and easy-to-use interfaces.<br>
+           I'm always learning, building new projects, and looking for opportunities to improve my work.
+          </p>
+        </div>
+
+        <!-- Right: rounded tags/pills cloud -->
+        <div class="pills-cloud">
+          <span class="pill-item">Product design</span>
+          <span class="pill-item">Design systems</span>
+          <span class="pill-item">Figma</span>
+          <span class="pill-item">Prototyping</span>
+          <span class="pill-item">Brand identity</span>
+          <span class="pill-item">User research</span>
+          <span class="pill-item">Front-end (HTML/CSS)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 PROJECTS SECTION -->
+    <section id="projects" class="doc-section">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 class="section-heading">Selected Projects</h2>
+      </div>
+
+      <div class="projects-list">
+        <!-- Project 1 -->
+        <article class="project-item">
+          <div class="project-header-row">
+            <h3 class="project-title">IT Consultant Challenge 2026<h3>
+            <span class="project-year">2026</span>
+          </div>
+          <p class="project-summary">**IT Consultant Challenge 2026**
+
+A technology consulting challenge focused on turning business requirements into practical solutions through AI, software development, and product thinking.
+<br>
+Tags: IT Consulting · AI · Product Development</p>
+          <div class="project-meta-pills">
+            <span class="tag-badge">Design Systems</span>
+            <span class="tag-badge">Figma Tokens</span>
+            <span class="tag-badge">Web Components</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-item">
+          <div class="project-header-row">
+            <h3 class="project-title">Personal Blogger Platform</h3>
+            <span class="project-year">2022</span>
+          </div>
+          <p class="project-summary">
+
+Built and maintained a personal Blogger platform over the past 4 years, sharing content, exploring web development, and gaining hands-on experience in website management.
+<br>
+Tags: Blogger · Web Development · Content Management</p>
+          <div class="project-meta-pills">
+            <span class="tag-badge">Fintech</span>
+            <span class="tag-badge">Product Design</span>
+            <span class="tag-badge">Dashboard</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-item">
+          <div class="project-header-row">
+            <h3 class="project-title">Open Source & Template Hub</h3>
+            <span class="project-year">2022</span>
+          </div>
+          <p class="project-summary">
+
+Created a platform for sharing free source code and website templates, helping developers learn, explore, and build projects more easily.
+<br>
+Tags: Open Source · Free Templates · Web Development</p>
+          <div class="project-meta-pills">
+            <span class="tag-badge">Mobile App</span>
+            <span class="tag-badge">Typography</span>
+            <span class="tag-badge">iOS &amp; Android</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 SKILLS SECTION -->
+    <section id="skills" class="doc-section">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2 class="section-heading">Capabilities &amp; Stack</h2>
+      </div>
+
+      <div class="skills-group-grid">
+        <div>
+          <h3 class="skill-box-title">Design</h3>
+          <div class="pills-cloud">
+            <span class="pill-item">UI/UX Design</span>
+            <span class="pill-item">Wireframing</span>
+            <span class="pill-item">Design Systems</span>
+          </div>
+        </div>
+        <div>
+          <h3 class="skill-box-title">Development &amp; Tools</h3>
+          <div class="pills-cloud">
+            <span class="pill-item">HTML5 &amp; Semantic Web</span>
+            <span class="pill-item">Modern CSS &amp; Flex/Grid</span>
+            <span class="pill-item">JavaScript</span>
+            <span class="pill-item">Figma</span>
+            <span class="pill-item">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <!-- 04 CONTACT FORM & DETAILS -->
+    <section id="contact" class="doc-section">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2 class="section-heading">Get in Touch</h2>
+      </div>
+
+      <div class="contact-card-list">
+        <a class="contact-card" href="https://mail.google.com/mail/u/0/#inbox" target="_blank" rel="noopener noreferrer">
+          <span class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>
+          </span>
+          <span class="contact-card-copy"><strong>Email</strong><small>vuongphap0990@gmail.com</small></span>
+          <span class="contact-card-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="contact-card" href="https://www.facebook.com/vphapaccount" target="_blank" rel="noopener noreferrer">
+          <span class="contact-card-icon contact-card-icon-chat" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 11.5a8.2 8.2 0 0 1-12.1 7.2L3 20l1.3-4.7A8.2 8.2 0 1 1 20.2 11.5Z"/></svg>
+          </span>
+          <span class="contact-card-copy"><strong>Messenger</strong><small>Quick conversations</small></span>
+          <span class="contact-card-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="contact-card" href="https://github.com/Phap-studio" target="_blank" rel="noopener noreferrer">
+          <span class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.95 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.1-1.45 3.04-1.15 3.04-1.15.61 1.53.23 2.67.12 2.95.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.76 1.02.76 2.06v3.1c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          </span>
+          <span class="contact-card-copy"><strong>GitHub</strong><small>Projects and open-source work</small></span>
+          <span class="contact-card-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <div class="contact-card-footer">
+          <span>Ho Chi Minh City, Vietnam</span>
+          <span>Typically replies within 24h</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="minimal-footer">
+      <p class="footer-legal">--Founded in 2026--</p>
+      <p class="footer-copyright">&copy; FROM 2026 TVP-BLOGGER. All rights reserved.</p>
+      <p class="footer-legal">&copy; FROM 2026 TVP BLOGGER, LTD. All rights reserved. Unauthorized commercial use or publication prohibited.</p>
+      <div class="footer-contact-details">
+        <span>Ho Chi Minh City, Viet Nam</span>
+        <span>Hotline: (+84) 912 665 729</span>
+        <span>Email: vuongphap0990@gmail.com</span>
+        <span>24/7 online days</span>
+      </div>
+      <p class="footer-legal">FROM TVP-BLOGGER Personal Blog about Web Development, UI/UX, Technology &amp; Creative Programming</p>
+      <div class="footer-links">
+        <span class="footer-link">GitHub</span>
+        <span class="footer-link">LinkedIn</span>
+        <span class="footer-link">FACE (Facebook)</span>
+      </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function() {
+      if (window.emailjs) {
+        emailjs.init('jJdb-zEIN9rQr63mU');
+      }
+    })();
+  </script>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
